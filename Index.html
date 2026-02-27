@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prince Jalvanshi Official</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background: linear-gradient(90deg, #007bff, #00c6ff);
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #222;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        section {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .card {
+            background: white;
+            margin: 20px auto;
+            padding: 20px;
+            width: 90%;
+            max-width: 600px;
+            box-shadow: 0px 0px 10px gray;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 150px;
+            border-radius: 50%;
+        }
+
+        input, textarea {
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: darkgreen;
+        }
+
+        .social a {
+            display: inline-block;
+            margin: 10px;
+            color: blue;
+            text-decoration: none;
+        }
+
+        footer {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25D366;
+            color: white;
+            padding: 15px;
+            border-radius: 50%;
+            text-decoration: none;
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Prince Jalvanshi</h1>
+    <p>Welcome to My Official Website</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <div class="card">
+        <img src="https://drive.google.com/file/d/1J7hOMDqr2OjBKWp-Fy1iCR_AVpvBr8M0/view?usp=drivesdk" alt="My Photo">
+        <h2>Hello!</h2>
+        <p>Ye meri professional coding website hai.</p>
+    </div>
+</section>
+
+<section id="about">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>Mera naam Prince Jalvanshi hai.  
+        Main apni personal aur professional information yahan share karta hoon.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="card">
+        <h2>Contact Me</h2>
+        <form onsubmit="return submitForm()">
+            <input type="text" placeholder="Your Name" required><br>
+            <input type="email" placeholder="Your Email" required><br>
+            <textarea placeholder="Your Message" rows="4" required></textarea><br>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<section>
+    <div class="card social">
+        <h2>Follow Me</h2>
+        <a href="https://youtube.com/Aspirant_prince_jalvanshi" target="_blank">YouTube</a>
+        <a href="https://instagram.com/prince_jalvanshi" target="_blank">Instagram</a>
+        <a href="https://facebook.com/prince_jalvanshi" target="_blank">Facebook</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Prince Jalvanshi | All Rights Reserved</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/+919305143520" target="_blank">💬</a>
+
+<script>
+function submitForm() {
+    alert("Dhanyavaad! Aapka message send ho gaya 😊");
+    return false;
+}
+</script>
+
+</body>
+</html>
